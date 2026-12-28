@@ -16,3 +16,38 @@
 *.sqlite
 *.sqlite3
 *.db
+
+# Python virtual environments & build artifacts
+.venv/
+venv/
+env/
+ENV/
+*.venv/
+**/.venv/
+**/venv/
+**/env/
+**/pyvenv.cfg
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Geo cache & checkpoints
+Geo/cache_distances.json
+Geo/cache_km_pf.json
+Geo/batches/
+*.tmp
+
+# Node / PWA (Site_Tool_01)
+node_modules/
+.next/
+.vite/
+coverage/
+*.local
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini

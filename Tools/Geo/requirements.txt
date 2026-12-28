@@ -1,0 +1,7 @@
+# Standard library only for fetch_distances.py (urllib, json, unicodedata, argparse).
+# Add optional packages below only when needed:
+requests>=2.32.0
+pandas>=2.2.0
+
+# Optional tooling for spreadsheet/CSV conversion & validation
+openpyxl>=3.1.0
