@@ -1,0 +1,11 @@
+{
+  "5105176": {
+    "ibge": "5105176",
+    "uf": "MT",
+    "city": "Juruena",
+    "lookup_key": "MT|juruena",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Juruena/MT: {}",
+    "updated_at": "2026-12-29T12:18:34.270542+00:00"
+  }
+}
