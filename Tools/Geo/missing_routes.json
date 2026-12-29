@@ -7,5 +7,419 @@
     "origin": "Passo Fundo, RS, Brasil",
     "reason": "Sem rota para Juruena/MT: {}",
     "updated_at": "2026-12-29T12:18:34.270542+00:00"
+  },
+  "1300029": {
+    "ibge": "1300029",
+    "uf": "AM",
+    "city": "Alvarães",
+    "lookup_key": "AM|alvaraes",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Alvarães/AM: {}",
+    "updated_at": "2026-12-29T13:22:29.635088+00:00"
+  },
+  "1300060": {
+    "ibge": "1300060",
+    "uf": "AM",
+    "city": "Amaturá",
+    "lookup_key": "AM|amatura",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Amaturá/AM: {}",
+    "updated_at": "2026-12-29T13:22:30.540995+00:00"
+  },
+  "1300086": {
+    "ibge": "1300086",
+    "uf": "AM",
+    "city": "Anamã",
+    "lookup_key": "AM|anama",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Anamã/AM: {}",
+    "updated_at": "2026-12-29T13:22:31.295087+00:00"
+  },
+  "1300102": {
+    "ibge": "1300102",
+    "uf": "AM",
+    "city": "Anori",
+    "lookup_key": "AM|anori",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Anori/AM: {}",
+    "updated_at": "2026-12-29T13:22:32.059729+00:00"
+  },
+  "1300201": {
+    "ibge": "1300201",
+    "uf": "AM",
+    "city": "Atalaia do Norte",
+    "lookup_key": "AM|atalaia do norte",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Atalaia do Norte/AM: {}",
+    "updated_at": "2026-12-29T13:22:33.799839+00:00"
+  },
+  "1300300": {
+    "ibge": "1300300",
+    "uf": "AM",
+    "city": "Autazes",
+    "lookup_key": "AM|autazes",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Autazes/AM: {}",
+    "updated_at": "2026-12-29T13:22:34.495150+00:00"
+  },
+  "1300409": {
+    "ibge": "1300409",
+    "uf": "AM",
+    "city": "Barcelos",
+    "lookup_key": "AM|barcelos",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Barcelos/AM: {}",
+    "updated_at": "2026-12-29T13:22:35.249710+00:00"
+  },
+  "1300508": {
+    "ibge": "1300508",
+    "uf": "AM",
+    "city": "Barreirinha",
+    "lookup_key": "AM|barreirinha",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Barreirinha/AM: {}",
+    "updated_at": "2026-12-29T13:22:35.985774+00:00"
+  },
+  "1300607": {
+    "ibge": "1300607",
+    "uf": "AM",
+    "city": "Benjamin Constant",
+    "lookup_key": "AM|benjamin constant",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Benjamin Constant/AM: {}",
+    "updated_at": "2026-12-29T13:22:36.773159+00:00"
+  },
+  "1300631": {
+    "ibge": "1300631",
+    "uf": "AM",
+    "city": "Beruri",
+    "lookup_key": "AM|beruri",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Beruri/AM: {}",
+    "updated_at": "2026-12-29T13:22:37.547160+00:00"
+  },
+  "1300680": {
+    "ibge": "1300680",
+    "uf": "AM",
+    "city": "Boa Vista do Ramos",
+    "lookup_key": "AM|boa vista do ramos",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Boa Vista do Ramos/AM: {}",
+    "updated_at": "2026-12-29T13:22:38.303670+00:00"
+  },
+  "1300805": {
+    "ibge": "1300805",
+    "uf": "AM",
+    "city": "Borba",
+    "lookup_key": "AM|borba",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Borba/AM: {}",
+    "updated_at": "2026-12-29T13:22:40.023144+00:00"
+  },
+  "1300839": {
+    "ibge": "1300839",
+    "uf": "AM",
+    "city": "Caapiranga",
+    "lookup_key": "AM|caapiranga",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Caapiranga/AM: {}",
+    "updated_at": "2026-12-29T13:22:40.787871+00:00"
+  },
+  "1300904": {
+    "ibge": "1300904",
+    "uf": "AM",
+    "city": "Canutama",
+    "lookup_key": "AM|canutama",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Canutama/AM: {}",
+    "updated_at": "2026-12-29T13:22:41.547698+00:00"
+  },
+  "1301001": {
+    "ibge": "1301001",
+    "uf": "AM",
+    "city": "Carauari",
+    "lookup_key": "AM|carauari",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Carauari/AM: {}",
+    "updated_at": "2026-12-29T13:22:42.176328+00:00"
+  },
+  "1301159": {
+    "ibge": "1301159",
+    "uf": "AM",
+    "city": "Careiro da Várzea",
+    "lookup_key": "AM|careiro da varzea",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Careiro da Várzea/AM: {}",
+    "updated_at": "2026-12-29T13:22:43.830746+00:00"
+  },
+  "1301209": {
+    "ibge": "1301209",
+    "uf": "AM",
+    "city": "Coari",
+    "lookup_key": "AM|coari",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Coari/AM: {}",
+    "updated_at": "2026-12-29T13:22:44.587759+00:00"
+  },
+  "1301308": {
+    "ibge": "1301308",
+    "uf": "AM",
+    "city": "Codajás",
+    "lookup_key": "AM|codajas",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Codajás/AM: {}",
+    "updated_at": "2026-12-29T13:22:45.452708+00:00"
+  },
+  "1301407": {
+    "ibge": "1301407",
+    "uf": "AM",
+    "city": "Eirunepé",
+    "lookup_key": "AM|eirunepe",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Eirunepé/AM: {}",
+    "updated_at": "2026-12-29T13:22:46.195713+00:00"
+  },
+  "1301506": {
+    "ibge": "1301506",
+    "uf": "AM",
+    "city": "Envira",
+    "lookup_key": "AM|envira",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Envira/AM: {}",
+    "updated_at": "2026-12-29T13:22:46.973764+00:00"
+  },
+  "1301605": {
+    "ibge": "1301605",
+    "uf": "AM",
+    "city": "Fonte Boa",
+    "lookup_key": "AM|fonte boa",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Fonte Boa/AM: {}",
+    "updated_at": "2026-12-29T13:22:47.598719+00:00"
+  },
+  "1301803": {
+    "ibge": "1301803",
+    "uf": "AM",
+    "city": "Ipixuna",
+    "lookup_key": "AM|ipixuna",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Ipixuna/AM: {}",
+    "updated_at": "2026-12-29T13:22:50.272320+00:00"
+  },
+  "1301951": {
+    "ibge": "1301951",
+    "uf": "AM",
+    "city": "Itamarati",
+    "lookup_key": "AM|itamarati",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Itamarati/AM: {}",
+    "updated_at": "2026-12-29T13:22:52.844271+00:00"
+  },
+  "1302108": {
+    "ibge": "1302108",
+    "uf": "AM",
+    "city": "Japurá",
+    "lookup_key": "AM|japura",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Japurá/AM: {}",
+    "updated_at": "2026-12-29T13:22:54.498792+00:00"
+  },
+  "1302207": {
+    "ibge": "1302207",
+    "uf": "AM",
+    "city": "Juruá",
+    "lookup_key": "AM|jurua",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Juruá/AM: {}",
+    "updated_at": "2026-12-29T13:22:55.128320+00:00"
+  },
+  "1302306": {
+    "ibge": "1302306",
+    "uf": "AM",
+    "city": "Jutaí",
+    "lookup_key": "AM|jutai",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Jutaí/AM: {}",
+    "updated_at": "2026-12-29T13:22:55.951383+00:00"
+  },
+  "1302702": {
+    "ibge": "1302702",
+    "uf": "AM",
+    "city": "Manicoré",
+    "lookup_key": "AM|manicore",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Manicoré/AM: {}",
+    "updated_at": "2026-12-29T13:23:00.779980+00:00"
+  },
+  "1302801": {
+    "ibge": "1302801",
+    "uf": "AM",
+    "city": "Maraã",
+    "lookup_key": "AM|maraa",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Maraã/AM: {}",
+    "updated_at": "2026-12-29T13:23:01.548570+00:00"
+  },
+  "1302900": {
+    "ibge": "1302900",
+    "uf": "AM",
+    "city": "Maués",
+    "lookup_key": "AM|maues",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Maués/AM: {}",
+    "updated_at": "2026-12-29T13:23:02.370885+00:00"
+  },
+  "1303007": {
+    "ibge": "1303007",
+    "uf": "AM",
+    "city": "Nhamundá",
+    "lookup_key": "AM|nhamunda",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Nhamundá/AM: {}",
+    "updated_at": "2026-12-29T13:23:03.001183+00:00"
+  },
+  "1303106": {
+    "ibge": "1303106",
+    "uf": "AM",
+    "city": "Nova Olinda do Norte",
+    "lookup_key": "AM|nova olinda do norte",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Nova Olinda do Norte/AM: {}",
+    "updated_at": "2026-12-29T13:23:03.639924+00:00"
+  },
+  "1303403": {
+    "ibge": "1303403",
+    "uf": "AM",
+    "city": "Parintins",
+    "lookup_key": "AM|parintins",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Parintins/AM: {}",
+    "updated_at": "2026-12-29T13:23:06.272855+00:00"
+  },
+  "1303502": {
+    "ibge": "1303502",
+    "uf": "AM",
+    "city": "Pauini",
+    "lookup_key": "AM|pauini",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Pauini/AM: {}",
+    "updated_at": "2026-12-29T13:23:06.907878+00:00"
+  },
+  "1303601": {
+    "ibge": "1303601",
+    "uf": "AM",
+    "city": "Santa Isabel do Rio Negro",
+    "lookup_key": "AM|santa isabel do rio negro",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Santa Isabel do Rio Negro/AM: {}",
+    "updated_at": "2026-12-29T13:23:09.595783+00:00"
+  },
+  "1303700": {
+    "ibge": "1303700",
+    "uf": "AM",
+    "city": "Santo Antônio do Içá",
+    "lookup_key": "AM|santo antonio do ica",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Santo Antônio do Içá/AM: {}",
+    "updated_at": "2026-12-29T13:23:10.354882+00:00"
+  },
+  "1303809": {
+    "ibge": "1303809",
+    "uf": "AM",
+    "city": "São Gabriel da Cachoeira",
+    "lookup_key": "AM|sao gabriel da cachoeira",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para São Gabriel da Cachoeira/AM: {}",
+    "updated_at": "2026-12-29T13:23:11.121645+00:00"
+  },
+  "1303908": {
+    "ibge": "1303908",
+    "uf": "AM",
+    "city": "São Paulo de Olivença",
+    "lookup_key": "AM|sao paulo de olivenca",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para São Paulo de Olivença/AM: {}",
+    "updated_at": "2026-12-29T13:23:11.887416+00:00"
+  },
+  "1303957": {
+    "ibge": "1303957",
+    "uf": "AM",
+    "city": "São Sebastião do Uatumã",
+    "lookup_key": "AM|sao sebastiao do uatuma",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para São Sebastião do Uatumã/AM: {}",
+    "updated_at": "2026-12-29T13:23:12.671750+00:00"
+  },
+  "1304005": {
+    "ibge": "1304005",
+    "uf": "AM",
+    "city": "Silves",
+    "lookup_key": "AM|silves",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Silves/AM: {}",
+    "updated_at": "2026-12-29T13:23:13.416900+00:00"
+  },
+  "1304062": {
+    "ibge": "1304062",
+    "uf": "AM",
+    "city": "Tabatinga",
+    "lookup_key": "AM|tabatinga",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Tabatinga/AM: {}",
+    "updated_at": "2026-12-29T13:23:14.089285+00:00"
+  },
+  "1304104": {
+    "ibge": "1304104",
+    "uf": "AM",
+    "city": "Tapauá",
+    "lookup_key": "AM|tapaua",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Tapauá/AM: {}",
+    "updated_at": "2026-12-29T13:23:14.865075+00:00"
+  },
+  "1304203": {
+    "ibge": "1304203",
+    "uf": "AM",
+    "city": "Tefé",
+    "lookup_key": "AM|tefe",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Tefé/AM: {}",
+    "updated_at": "2026-12-29T13:23:15.605892+00:00"
+  },
+  "1304237": {
+    "ibge": "1304237",
+    "uf": "AM",
+    "city": "Tonantins",
+    "lookup_key": "AM|tonantins",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Tonantins/AM: {}",
+    "updated_at": "2026-12-29T13:23:16.265601+00:00"
+  },
+  "1304260": {
+    "ibge": "1304260",
+    "uf": "AM",
+    "city": "Uarini",
+    "lookup_key": "AM|uarini",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Uarini/AM: {}",
+    "updated_at": "2026-12-29T13:23:17.025906+00:00"
+  },
+  "1304302": {
+    "ibge": "1304302",
+    "uf": "AM",
+    "city": "Urucará",
+    "lookup_key": "AM|urucara",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Urucará/AM: {}",
+    "updated_at": "2026-12-29T13:23:17.667527+00:00"
+  },
+  "1304401": {
+    "ibge": "1304401",
+    "uf": "AM",
+    "city": "Urucurituba",
+    "lookup_key": "AM|urucurituba",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Urucurituba/AM: {}",
+    "updated_at": "2026-12-29T13:23:18.407547+00:00"
   }
 }

@@ -64,8 +64,12 @@ def compute_route(origin: str, city: str, uf: str, api_key: str) -> tuple[int, i
         raise NoRouteError(f"Sem rota para {city}/{uf}: {res}")
 
     route = routes[0]
+    if "distanceMeters" not in route:
+        return 0, 0
+
     km = round(route["distanceMeters"] / 1000)
-    duration_sec = int(str(route["duration"]).rstrip("s"))
+    duration_raw = str(route.get("duration", "0s")).rstrip("s")
+    duration_sec = int(float(duration_raw)) if duration_raw else 0
     minutes = round(duration_sec / 60)
     return km, minutes
 
