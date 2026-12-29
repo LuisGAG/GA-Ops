@@ -38,6 +38,7 @@ build/
 Geo/cache_distances.json
 Geo/cache_km_pf.json
 Geo/missing_routes.json
+Tools/Geo/missing_routes.json
 Geo/batches/
 *.tmp
 
@@ -53,4 +54,3 @@ coverage/
 Thumbs.db
 desktop.ini
 **/cache_distances.json
-Tools/Geo/missing_routes.json
