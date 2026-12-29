@@ -53,3 +53,4 @@ coverage/
 Thumbs.db
 desktop.ini
 **/cache_distances.json
+Tools/Geo/missing_routes.json
