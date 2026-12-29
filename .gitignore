@@ -35,11 +35,11 @@ dist/
 build/
 
 # Geo cache & checkpoints
-Geo/cache_distances.json
-Geo/cache_km_pf.json
-Geo/missing_routes.json
-Tools/Geo/missing_routes.json
-Geo/batches/
+**/Geo/cache_distances.json
+**/Geo/cache_km_pf.json
+**/Geo/missing_routes.json
+**/Geo/batches/
+**/cache_distances.json
 *.tmp
 
 # Node / PWA (Site_Tool_01)
