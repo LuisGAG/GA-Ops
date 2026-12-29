@@ -1,23 +1,23 @@
 r"""
 Exporta o cache de distâncias (JSON) e/ou pendências (missing_routes.json) para CSV
 compatível com Excel (UTF-8 BOM, separador ';').
-Arquivos gerados vão por padrão para Geo/exports/.
+Por padrão, lê e grava em Geo/Output/.
 
 Como usar (a partir da pasta Tools/):
-  1. Tudo junto em um único CSV (padrão -> Geo/exports/cache_km_pf.csv):
+  1. Tudo junto em um único CSV (padrão -> Geo/Output/cache_km_pf.csv):
      python .\Geo\export_json_to_csv.py
 
   2. Apenas o cache com rota (ignora missing):
-     python .\Geo\export_json_to_csv.py --mode cache --out .\Geo\exports\cache_km_pf.csv
+     python .\Geo\export_json_to_csv.py --mode cache --out .\Geo\Output\cache_km_pf.csv
 
   3. Apenas as pendências (missing_routes.json) para revisão manual:
-     python .\Geo\export_json_to_csv.py --mode missing --out .\Geo\exports\missing_routes.csv
+     python .\Geo\export_json_to_csv.py --mode missing --out .\Geo\Output\missing_routes.csv
 
   4. Gerar os dois CSVs de uma vez (cache + missing separados):
-     python .\Geo\export_json_to_csv.py --mode cache --out .\Geo\exports\cache_km_pf.csv --missing-out .\Geo\exports\missing_routes.csv
+     python .\Geo\export_json_to_csv.py --mode cache --out .\Geo\Output\cache_km_pf.csv --missing-out .\Geo\Output\missing_routes.csv
 
   5. Caminhos personalizados:
-     python .\Geo\export_json_to_csv.py --cache .\Geo\cache_distances.json --missing .\Geo\missing_routes.json --mode all --out .\Geo\exports\export_all.csv
+     python .\Geo\export_json_to_csv.py --cache .\Geo\Output\cache_distances.json --missing .\Geo\Output\missing_routes.json --mode all --out .\Geo\Output\export_all.csv
 """
 
 from __future__ import annotations
@@ -103,7 +103,7 @@ def write_csv(path: Path, rows: list[dict], delimiter: str) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Export Geo distance cache and/or missing routes to CSV.")
-    parser.add_argument("--cache", type=Path, default=Path("Geo/cache_distances.json"))
+    parser.add_argument("--cache", type=Path, default=Path("Geo/Output/cache_distances.json"))
     parser.add_argument("--missing", type=Path, default=None, help="Default: missing_routes.json next to cache")
     parser.add_argument(
         "--mode",
@@ -111,12 +111,12 @@ def main() -> None:
         default="all",
         help="What to export to --out: 'all' (default), 'cache' only, or 'missing' only",
     )
-    parser.add_argument("--out", type=Path, default=Path("Geo/exports/cache_km_pf.csv"))
+    parser.add_argument("--out", type=Path, default=Path("Geo/Output/cache_km_pf.csv"))
     parser.add_argument(
         "--missing-out",
         type=Path,
         default=None,
-        help="Optional separate CSV path (e.g. Geo/exports/missing_routes.csv) in the same run",
+        help="Optional separate CSV path (e.g. Geo/Output/missing_routes.csv) in the same run",
     )
     parser.add_argument("--delimiter", default=";", help="CSV delimiter (default: ';')")
     args = parser.parse_args()
