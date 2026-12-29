@@ -421,5 +421,230 @@
     "origin": "Passo Fundo, RS, Brasil",
     "reason": "Sem rota para Urucurituba/AM: {}",
     "updated_at": "2026-12-29T13:23:18.407547+00:00"
+  },
+  "1200328": {
+    "ibge": "1200328",
+    "uf": "AC",
+    "city": "Jordão",
+    "lookup_key": "AC|jordao",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Jordão/AC: {}",
+    "updated_at": "2026-12-29T13:47:17.400093+00:00"
+  },
+  "1200351": {
+    "ibge": "1200351",
+    "uf": "AC",
+    "city": "Marechal Thaumaturgo",
+    "lookup_key": "AC|marechal thaumaturgo",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Marechal Thaumaturgo/AC: {}",
+    "updated_at": "2026-12-29T13:47:19.970688+00:00"
+  },
+  "1200393": {
+    "ibge": "1200393",
+    "uf": "AC",
+    "city": "Porto Walter",
+    "lookup_key": "AC|porto walter",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Porto Walter/AC: {}",
+    "updated_at": "2026-12-29T13:47:21.771958+00:00"
+  },
+  "1200435": {
+    "ibge": "1200435",
+    "uf": "AC",
+    "city": "Santa Rosa do Purus",
+    "lookup_key": "AC|santa rosa do purus",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Santa Rosa do Purus/AC: {}",
+    "updated_at": "2026-12-29T13:47:24.239145+00:00"
+  },
+  "1600105": {
+    "ibge": "1600105",
+    "uf": "AP",
+    "city": "Amapá",
+    "lookup_key": "AP|amapa",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Amapá/AP: {}",
+    "updated_at": "2026-12-29T13:49:20.545187+00:00"
+  },
+  "2104305": {
+    "ibge": "2104305",
+    "uf": "MA",
+    "city": "Godofredo Viana",
+    "lookup_key": "MA|godofredo viana",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Godofredo Viana/MA: {}",
+    "updated_at": "2026-12-29T13:53:59.541809+00:00"
+  },
+  "1500305": {
+    "ibge": "1500305",
+    "uf": "PA",
+    "city": "Afuá",
+    "lookup_key": "PA|afua",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Afuá/PA: {}",
+    "updated_at": "2026-12-29T13:56:27.091237+00:00"
+  },
+  "1500701": {
+    "ibge": "1500701",
+    "uf": "PA",
+    "city": "Anajás",
+    "lookup_key": "PA|anajas",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Anajás/PA: {}",
+    "updated_at": "2026-12-29T13:56:31.804630+00:00"
+  },
+  "1501006": {
+    "ibge": "1501006",
+    "uf": "PA",
+    "city": "Aveiro",
+    "lookup_key": "PA|aveiro",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Aveiro/PA: {}",
+    "updated_at": "2026-12-29T13:56:36.618811+00:00"
+  },
+  "1501105": {
+    "ibge": "1501105",
+    "uf": "PA",
+    "city": "Bagre",
+    "lookup_key": "PA|bagre",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Bagre/PA: {}",
+    "updated_at": "2026-12-29T13:56:38.411003+00:00"
+  },
+  "1501808": {
+    "ibge": "1501808",
+    "uf": "PA",
+    "city": "Breves",
+    "lookup_key": "PA|breves",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Breves/PA: {}",
+    "updated_at": "2026-12-29T13:56:51.091172+00:00"
+  },
+  "1502509": {
+    "ibge": "1502509",
+    "uf": "PA",
+    "city": "Chaves",
+    "lookup_key": "PA|chaves",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Chaves/PA: {}",
+    "updated_at": "2026-12-29T13:57:00.061861+00:00"
+  },
+  "1502806": {
+    "ibge": "1502806",
+    "uf": "PA",
+    "city": "Curralinho",
+    "lookup_key": "PA|curralinho",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Curralinho/PA: {}",
+    "updated_at": "2026-12-29T13:57:05.766854+00:00"
+  },
+  "1503002": {
+    "ibge": "1503002",
+    "uf": "PA",
+    "city": "Faro",
+    "lookup_key": "PA|faro",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Faro/PA: {}",
+    "updated_at": "2026-12-29T13:57:10.347314+00:00"
+  },
+  "1503101": {
+    "ibge": "1503101",
+    "uf": "PA",
+    "city": "Gurupá",
+    "lookup_key": "PA|gurupa",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Gurupá/PA: {}",
+    "updated_at": "2026-12-29T13:57:13.901806+00:00"
+  },
+  "1504505": {
+    "ibge": "1504505",
+    "uf": "PA",
+    "city": "Melgaço",
+    "lookup_key": "PA|melgaco",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Melgaço/PA: {}",
+    "updated_at": "2026-12-29T13:57:32.351355+00:00"
+  },
+  "1504901": {
+    "ibge": "1504901",
+    "uf": "PA",
+    "city": "Muaná",
+    "lookup_key": "PA|muana",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Muaná/PA: {}",
+    "updated_at": "2026-12-29T13:57:36.760744+00:00"
+  },
+  "1505205": {
+    "ibge": "1505205",
+    "uf": "PA",
+    "city": "Oeiras do Pará",
+    "lookup_key": "PA|oeiras do para",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Oeiras do Pará/PA: {}",
+    "updated_at": "2026-12-29T13:57:43.408428+00:00"
+  },
+  "1505700": {
+    "ibge": "1505700",
+    "uf": "PA",
+    "city": "Ponta de Pedras",
+    "lookup_key": "PA|ponta de pedras",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Ponta de Pedras/PA: {}",
+    "updated_at": "2026-12-29T13:57:56.685351+00:00"
+  },
+  "1505809": {
+    "ibge": "1505809",
+    "uf": "PA",
+    "city": "Portel",
+    "lookup_key": "PA|portel",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Portel/PA: {}",
+    "updated_at": "2026-12-29T13:57:57.323808+00:00"
+  },
+  "1506401": {
+    "ibge": "1506401",
+    "uf": "PA",
+    "city": "Santa Cruz do Arari",
+    "lookup_key": "PA|santa cruz do arari",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Santa Cruz do Arari/PA: {}",
+    "updated_at": "2026-12-29T13:58:09.190544+00:00"
+  },
+  "1507706": {
+    "ibge": "1507706",
+    "uf": "PA",
+    "city": "São Sebastião da Boa Vista",
+    "lookup_key": "PA|sao sebastiao da boa vista",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para São Sebastião da Boa Vista/PA: {}",
+    "updated_at": "2026-12-29T13:58:28.007602+00:00"
+  },
+  "1507979": {
+    "ibge": "1507979",
+    "uf": "PA",
+    "city": "Terra Santa",
+    "lookup_key": "PA|terra santa",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Terra Santa/PA: {}",
+    "updated_at": "2026-12-29T13:58:33.529758+00:00"
+  },
+  "2605459": {
+    "ibge": "2605459",
+    "uf": "PE",
+    "city": "Fernando de Noronha",
+    "lookup_key": "PE|fernando de noronha",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Fernando de Noronha/PE: {}",
+    "updated_at": "2026-12-29T14:03:41.952716+00:00"
+  },
+  "2404101": {
+    "ibge": "2404101",
+    "uf": "RN",
+    "city": "Galinhos",
+    "lookup_key": "RN|galinhos",
+    "origin": "Passo Fundo, RS, Brasil",
+    "reason": "Sem rota para Galinhos/RN: {}",
+    "updated_at": "2026-12-29T14:10:18.132926+00:00"
   }
 }
