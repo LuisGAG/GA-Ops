@@ -15,7 +15,7 @@ BATCHES = {
     "1B": ["SP", "MG", "RJ", "ES"],
     "1C": ["GO", "DF", "BA"],
     "1D": ["SC", "AM", "TO"],
-    "2": [pip list
+    "2": [
         "RS", "AC", "AL", "AP", "CE", "MA", "PA",
         "PB", "PE", "PI", "RN", "RO", "RR", "SE",
     ],
