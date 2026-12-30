@@ -1,16 +1,32 @@
 # Secrets & local env
 .env
 .env.*
+!.env.example
 *.key
 
 # Commercial / PII data & exports
-*.xlsx
-*.xlsm
-*.csv
-*.tsv
+**/*.xlsx
+**/*.xlsm
+**/*.csv
+**/*.tsv
+**/*.pdf
+**/*.txt
+**/*.rtf
+**/*.doc
+**/*.docx
 *leads*
 *clientes*
 *vendedores*
+**/data-local/
+**/media-local/
+
+# Raw media (keep only explicit public placeholders)
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.webp
+**/*.heic
+!**/public/assets/placeholders/**
 
 # Local caches / DB snapshots (adjust if you want to commit small sample caches)
 *.sqlite
@@ -52,4 +68,3 @@ coverage/
 .DS_Store
 Thumbs.db
 desktop.ini
-**/cache_distances.json

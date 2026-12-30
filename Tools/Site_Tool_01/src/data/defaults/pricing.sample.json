@@ -1,0 +1,48 @@
+{
+  "configId": "v133-sample",
+  "version": "1.33.0-sample",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "updatedByAdminId": "bootstrap-admin",
+  "notes": "Exemplo neutro para desenvolvimento offline; substituir via AdminPricingPage ou data-local/.",
+  "commercial": {
+    "commissionRate": 0.03,
+    "defaultValidityDays": 7,
+    "freightPerKm": 14,
+    "originCity": "Passo Fundo - RS"
+  },
+  "unitPrices": {
+    "floorPolishedPerM2": 180,
+    "roofSimplePerM2": 130,
+    "roofLisoPerM2": 90,
+    "roofSemiPerM2": 60,
+    "roofSandPerM2": 80,
+    "precastSlabPerM2": 300,
+    "gutterPerLinearM": 150,
+    "fasciaPerM2": 200,
+    "gatePerLinearM": 1000,
+    "ridgeVentPerLinearM": 80,
+    "heightExtraPerM2": 10,
+    "assemblyDiscountOpenPerM2": 40,
+    "assemblyDiscountClosedPerM2": 60
+  },
+  "tiers": [
+    {
+      "widthL": 10,
+      "lengthC": 20,
+      "baseHeightM": 6,
+      "maxHeightM": 12,
+      "dropPct": 0.1,
+      "skeletonPrice": 62265,
+      "closedPrice": 108990
+    },
+    {
+      "widthL": 20,
+      "lengthC": 40,
+      "baseHeightM": 6,
+      "maxHeightM": 12,
+      "dropPct": 0.1,
+      "skeletonPrice": 208000,
+      "closedPrice": 324000
+    }
+  ]
+}
